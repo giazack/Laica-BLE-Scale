@@ -1,0 +1,14 @@
+{
+  "domain": "laica_scale",
+  "name": "Laica BLE Scale",
+  "doc": "https://github.com/yourrepo/laica_scale",
+  "version": "0.0.1",
+  "issue_tracker": "https://github.com/yourrepo/laica_scale/issues",
+  "dependencies": ["bluetooth"],
+  "codeowners": ["@yourname"],
+  "requirements": [],
+  "iot_class": "local_push",
+  "config_flow": true,
+  "integration_type": "device",
+  "quality_scale": "internal"
+}
